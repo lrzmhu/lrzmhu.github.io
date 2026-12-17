@@ -212,42 +212,65 @@ git push</code></pre>
           </article>
           <article class="trace" id="trace-2" aria-labelledby="trace-2-titre">
             <header class="trace-head">
-              <span class="badge-soft"><i class="bi bi-journal-code" aria-hidden="true"></i>SAÉ 1.05 · SAE15</span>
-              <h2 id="trace-2-titre">Trace n°2 · Des données brutes à une visualisation utile</h2>
-              <p>Traitement des données « Étudiants et intervenants » pour en tirer une visualisation exploitable.</p>
+              <span class="badge-soft"><i class="bi bi-journal-code" aria-hidden="true"></i>SAÉ 1.05 · SAE15 · projet en cours</span>
+              <h2 id="trace-2-titre">Trace n°2 · Régularité des TER : des données brutes à une visualisation utile</h2>
+              <p>Projet d'équipe : collecter les données ouvertes de la SNCF sur la ponctualité des TER, les traiter puis présenter les résultats.</p>
             </header>
             <div class="trace-body">
               <section class="trace-step">
                 <span class="step-num">01</span>
                 <div>
                   <h3>Contexte de la SAÉ</h3>
-                  <p>SAÉ 1.05 « Traiter des données » (SAE15 à l'IUT de Béthune), au premier semestre du BUT R&amp;T. <span class="todo">[À compléter : travail individuel ou en équipe, durée, déroulement]</span></p>
+                  <p>SAÉ 1.05 « Traiter des données » (SAE15 à l'IUT de Béthune), au premier semestre du BUT R&amp;T. Projet réalisé en équipe de trois sur plusieurs séances, et suivi sur un dépôt GitLab de l'Université d'Artois où chaque membre envoie ses propres contributions.</p>
                 </div>
               </section>
               <section class="trace-step">
                 <span class="step-num">02</span>
                 <div>
                   <h3>Objectif du travail</h3>
-                  <p><span class="todo">[À compléter : ce qui était demandé, résumé du cahier des charges en une ou deux phrases]</span></p>
+                  <p>Étudier la régularité mensuelle des TER à partir des données ouvertes de la SNCF : collecter automatiquement les données, les nettoyer et les analyser, puis présenter les résultats sous une forme lisible sur une page web.</p>
                 </div>
               </section>
               <section class="trace-step">
                 <span class="step-num">03</span>
                 <div>
                   <h3>La trace présentée</h3>
-                  <figure class="trace-figure mb-4">
-                  <div class="placeholder-media">
-                    <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
-                    <strong>Emplacement pour la visualisation obtenue</strong>
-                    <small>Capture du graphique ou du tableau de bord produit à partir des données « Étudiants et intervenants ».</small>
+                  <p>Organisation du dépôt GitLab du projet, après les deux premières séances :</p>
+                  <div class="code-block mb-4">
+                    <div class="code-block-head"><span>Arborescence du dépôt</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code>sae105-regularite-ter/
+├── README.md              présentation du projet et de l'équipe
+├── INTENTIONS.md          fichier d'intentions de l'équipe
+├── .gitignore
+├── scripts/
+│   └── collecte.py        téléchargement automatique des données SNCF (ma partie)
+├── data/raw/
+│   ├── collecte.json      informations sur la collecte (date, nombre de lignes, taille)
+│   └── regularite-mensuelle-ter.csv   données brutes, janvier 2013 à novembre 2026
+├── docs/                  planning et description des données (à venir)
+└── web/                   page de présentation des résultats (à venir)</code></pre>
                   </div>
-                    <figcaption><span class="todo">[Légende : que montre cette capture, et pourquoi est-elle importante ?]</span></figcaption>
-                  </figure>
-                  <div class="code-block">
-                    <div class="code-block-head"><span>Extrait de code · à compléter</span><button class="btn-copy" type="button">Copier</button></div>
-                    <pre><code># Emplacement réservé à un extrait du programme de traitement
-# des données réalisé pendant la SAÉ 1.05.
-# Remplacer ces lignes par le code réellement écrit.</code></pre>
+                  <p>Historique de mes contributions sur le dépôt :</p>
+                  <div class="table-wrap mb-4">
+                    <div class="table-responsive">
+                      <table class="table table-tech align-middle">
+                        <caption class="visually-hidden">Historique de mes commits sur le dépôt GitLab du projet</caption>
+                        <thead><tr><th scope="col">Date</th><th scope="col">Message du commit</th><th scope="col">Fichier</th></tr></thead>
+                        <tbody>
+                          <tr><td>03/12/2026</td><td>Ajout du fichier d'intentions de l'équipe</td><td class="mono small">INTENTIONS.md</td></tr>
+                          <tr><td>03/12/2026</td><td>Initialisation du README : problématique et équipe</td><td class="mono small">README.md</td></tr>
+                          <tr><td>03/12/2026</td><td>Ajout du .gitignore</td><td class="mono small">.gitignore</td></tr>
+                          <tr><td>17/12/2026</td><td>Script de collecte des données SNCF</td><td class="mono small">scripts/collecte.py</td></tr>
+                          <tr><td>17/12/2026</td><td>Informations de la collecte du 17/12</td><td class="mono small">data/raw/collecte.json</td></tr>
+                          <tr><td>17/12/2026</td><td>Ajout des données brutes SNCF</td><td class="mono small">data/raw/regularite-mensuelle-ter.csv</td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  <div class="code-block mb-0">
+                    <div class="code-block-head"><span>Python · scripts/collecte.py · à compléter</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code># Emplacement réservé à un extrait commenté de scripts/collecte.py
+# (téléchargement des données SNCF et enregistrement dans data/raw/).</code></pre>
                   </div>
                 </div>
               </section>
@@ -255,7 +278,12 @@ git push</code></pre>
                 <span class="step-num">04</span>
                 <div>
                   <h3>Explications techniques</h3>
-                  <p><span class="todo">[À compléter : expliquer chaque élément important de la trace (commandes, paramètres, choix techniques) et le résultat obtenu]</span></p>
+                  <ul>
+                    <li><strong>Collecte automatisée :</strong> le script <code>scripts/collecte.py</code> télécharge le jeu de données de régularité mensuelle des TER publié par la SNCF et l'enregistre dans <code>data/raw/</code>. Le fichier <code>collecte.json</code> garde une trace de chaque collecte : date, nombre de lignes et taille.</li>
+                    <li><strong>Données brutes :</strong> le fichier CSV compte 2 422 lignes, de janvier 2013 à novembre 2026. Il est conservé tel quel ; le nettoyage se fera dans un script séparé, à la séance suivante.</li>
+                    <li><strong>Premiers résultats :</strong> l'Occitanie est la région la plus touchée (11,7 % de retards), la Bretagne la plus fiable, et novembre est le mois le plus difficile (11,1 % de retards).</li>
+                    <li><strong>Travail collaboratif :</strong> le projet est versionné sous Git sur le GitLab de l'IUT. Chaque membre de l'équipe dispose de son propre compte, ce qui permet de suivre qui a contribué à quoi dans l'historique.</li>
+                  </ul>
                 </div>
               </section>
               <section class="trace-step">
@@ -263,7 +291,9 @@ git push</code></pre>
                 <div>
                   <h3>Apprentissages critiques associés</h3>
                   <ul class="ac-list">
-                    <li><span class="ac-code">AC1x.xx</span><span><span class="todo">[À compléter : code et intitulé de l'AC, d'après le document « AC par SAÉ » de l'IUT]</span></span></li>
+                    <li><span class="ac-code">AC13.03</span><span>Traduire un algorithme, dans un langage et pour un environnement donné <span class="todo">[à confirmer avec le document « AC par SAÉ »]</span></span></li>
+                    <li><span class="ac-code">AC13.05</span><span>Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix <span class="todo">[à confirmer avec le document « AC par SAÉ »]</span></span></li>
+                    <li><span class="ac-code">AC13.06</span><span>S'intégrer dans un environnement propice au développement et au travail collaboratif <span class="todo">[à confirmer avec le document « AC par SAÉ »]</span></span></li>
                   </ul>
                 </div>
               </section>
@@ -271,7 +301,7 @@ git push</code></pre>
                 <span class="step-num">06</span>
                 <div>
                   <h3>Ce que j'ai appris</h3>
-                  <div class="learned"><p><span class="todo">[À rédiger avec mes propres mots : difficultés rencontrées, solutions trouvées, ce que je referais autrement]</span></p></div>
+                  <div class="learned"><p>Ce projet m'apprend à organiser un travail d'équipe autour d'un dépôt Git : répartir les tâches par séance, faire des commits clairs et suivre l'historique des contributions. J'ai aussi découvert l'intérêt d'automatiser la collecte de données ouvertes, pour pouvoir mettre l'analyse à jour dès que de nouvelles données sont publiées. Cette trace sera complétée au fil des prochaines séances, avec le traitement des données et leur visualisation.</p></div>
                 </div>
               </section>
             </div>
