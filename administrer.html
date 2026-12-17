@@ -105,49 +105,63 @@
           <article class="trace" id="trace-1" aria-labelledby="trace-1-titre">
             <header class="trace-head">
               <span class="badge-soft"><i class="bi bi-journal-code" aria-hidden="true"></i>SAÉ 1.01 · SAE11</span>
-              <h2 id="trace-1-titre">Trace n°1 · Hygiène informatique et cybersécurité</h2>
-              <p>Les bonnes pratiques de sécurité appliquées à un poste de travail.</p>
+              <h2 id="trace-1-titre">Trace n°1 · Présentation sur l'OSINT</h2>
+              <p>Un exposé de sensibilisation sur le renseignement en sources ouvertes : ses sources, ses outils et son cadre légal.</p>
             </header>
             <div class="trace-body">
               <section class="trace-step">
                 <span class="step-num">01</span>
                 <div>
                   <h3>Contexte de la SAÉ</h3>
-                  <p>SAÉ 1.01 « Se sensibiliser à l'hygiène informatique et à la cybersécurité » (SAE11 à l'IUT de Béthune), au premier semestre du BUT R&amp;T. <span class="todo">[À compléter : travail individuel ou en équipe, durée, déroulement]</span></p>
+                  <p>SAÉ 1.01 « Se sensibiliser à l'hygiène informatique et à la cybersécurité » (SAE11 à l'IUT de Béthune), au premier semestre du BUT R&amp;T. J'ai réalisé une présentation de dix diapositives consacrée à un thème de cybersécurité : l'OSINT (<em>Open Source Intelligence</em>), ou renseignement en sources ouvertes.</p>
                 </div>
               </section>
               <section class="trace-step">
                 <span class="step-num">02</span>
                 <div>
                   <h3>Objectif du travail</h3>
-                  <p><span class="todo">[À compléter : ce qui était demandé, résumé du cahier des charges en une ou deux phrases]</span></p>
+                  <p>Comprendre puis expliquer ce qu'est l'OSINT : d'où proviennent les informations publiques, quels outils permettent de les collecter, à quoi elles servent et dans quel cadre légal, afin de sensibiliser aux risques liés aux informations accessibles à tous en ligne.</p>
                 </div>
               </section>
               <section class="trace-step">
                 <span class="step-num">03</span>
                 <div>
                   <h3>La trace présentée</h3>
+                  <p>Deux diapositives extraites de ma présentation :</p>
                   <figure class="trace-figure mb-4">
-                  <div class="placeholder-media">
-                    <i class="bi bi-shield-check" aria-hidden="true"></i>
-                    <strong>Emplacement pour une capture d'écran commentée</strong>
-                    <small>Par exemple : un réglage de sécurité appliqué pendant la SAÉ (mises à jour, pare-feu, mots de passe, sauvegardes).</small>
-                  </div>
-                    <figcaption><span class="todo">[Légende : que montre cette capture, et pourquoi est-elle importante ?]</span></figcaption>
+                    <a href="assets/images/traces/sae101-osint-sources.webp"><img src="assets/images/traces/sae101-osint-sources.webp" alt="Diapositive présentant les quatre familles de sources de l'OSINT : réseaux sociaux, web et archives, données officielles, sources techniques" width="1200" height="675" loading="lazy"></a>
+                    <figcaption>Diapositive 5 : les quatre grandes familles de sources ouvertes.</figcaption>
                   </figure>
-                  <div class="code-block">
-                    <div class="code-block-head"><span>Extrait de configuration ou de rapport · à compléter</span><button class="btn-copy" type="button">Copier</button></div>
-                    <pre><code># Emplacement réservé à un extrait issu de la SAÉ 1.01
-# (réglage de sécurité, commande saisie, extrait du rapport...)
-# Remplacer ces lignes par le travail réellement réalisé.</code></pre>
-                  </div>
+                  <figure class="trace-figure mb-4">
+                    <a href="assets/images/traces/sae101-osint-outils.webp"><img src="assets/images/traces/sae101-osint-outils.webp" alt="Diapositive présentant un tableau des outils de l'OSINT : Sherlock, theHarvester, Shodan, Maltego, SpiderFoot, TinEye et Wayback Machine" width="1200" height="675" loading="lazy"></a>
+                    <figcaption>Diapositive 6 : les outils emblématiques de l'OSINT et leur usage.</figcaption>
+                  </figure>
+                  <p class="mb-2">Plan complet de la présentation :</p>
+                  <ol class="mb-0">
+                    <li>L'OSINT : renseignement en sources ouvertes</li>
+                    <li>Qu'est-ce que l'OSINT ?</li>
+                    <li>Des agences secrètes à l'accès universel</li>
+                    <li>Le cycle de renseignement OSINT</li>
+                    <li>Un écosystème de sources diversifiées</li>
+                    <li>Les outils emblématiques de l'OSINT</li>
+                    <li>Les domaines d'application</li>
+                    <li>Le cadre légal et les responsabilités</li>
+                    <li>Les avantages et les limites</li>
+                    <li>Bellingcat : l'OSINT en action</li>
+                  </ol>
                 </div>
               </section>
               <section class="trace-step">
                 <span class="step-num">04</span>
                 <div>
                   <h3>Explications techniques</h3>
-                  <p><span class="todo">[À compléter : expliquer chaque élément important de la trace (commandes, paramètres, choix techniques) et le résultat obtenu]</span></p>
+                  <ul>
+                    <li><strong>Le cycle de renseignement</strong> se déroule en quatre étapes : définir l'objectif, collecter les données, les traiter, puis éventuellement les diffuser.</li>
+                    <li><strong>Les sources</strong> sont variées : réseaux sociaux, sites web et archives (Wayback Machine), registres et données publiques officielles, sources techniques comme le code public ou les métadonnées de fichiers.</li>
+                    <li><strong>Les outils</strong> automatisent la collecte : Sherlock et Maigret recherchent un pseudonyme sur des centaines de plateformes, theHarvester collecte les adresses e-mail et sous-domaines d'un domaine, Shodan recense les objets connectés exposés sur Internet, Maltego cartographie les liens entre les données.</li>
+                    <li><strong>En cybersécurité</strong>, l'OSINT sert à la reconnaissance avant un audit ou un test d'intrusion, et à la détection de fuites de données. Limiter les informations que l'on expose publiquement fait donc partie de l'hygiène informatique.</li>
+                    <li><strong>Le cadre légal</strong> : une information publique n'est pas libre de tout cadre. En Europe, le RGPD impose une finalité légitime à toute collecte de données personnelles. Le même outil peut servir un usage protecteur (sécurité, journalisme) ou malveillant (cyberharcèlement, doxxing).</li>
+                  </ul>
                 </div>
               </section>
               <section class="trace-step">
@@ -155,7 +169,7 @@
                 <div>
                   <h3>Apprentissages critiques associés</h3>
                   <ul class="ac-list">
-                    <li><span class="ac-code">AC1x.xx</span><span><span class="todo">[À compléter : code et intitulé de l'AC, d'après le document « AC par SAÉ » de l'IUT]</span></span></li>
+                    <li><span class="ac-code">AC1x.xx</span><span><span class="todo">[À reporter depuis le document « AC par SAÉ » : AC visés par la SAÉ 1.01]</span></span></li>
                   </ul>
                 </div>
               </section>
@@ -163,7 +177,7 @@
                 <span class="step-num">06</span>
                 <div>
                   <h3>Ce que j'ai appris</h3>
-                  <div class="learned"><p><span class="todo">[À rédiger avec mes propres mots : difficultés rencontrées, solutions trouvées, ce que je referais autrement]</span></p></div>
+                  <div class="learned"><p>Ce travail m'a fait prendre conscience de la quantité d'informations accessibles publiquement sur chacun de nous, et de la facilité avec laquelle des outils gratuits permettent de les rassembler. J'ai aussi compris qu'une information publique n'est pas libre de tout cadre : le RGPD encadre sa collecte, et l'usage qui en est fait dépend avant tout de l'intention de celui qui l'utilise.</p></div>
                 </div>
               </section>
             </div>
