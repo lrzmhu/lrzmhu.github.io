@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets · Lorenzo Mahieu</title>
+  <meta name="description" content="Les projets informatiques de Lorenzo Mahieu, étudiant en BUT R&amp;T.">
+  <meta name="author" content="Lorenzo Mahieu">
+  <meta name="theme-color" content="#05070c">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Polices : Space Grotesk (titres), Inter (texte), JetBrains Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Bootstrap 5.3.9 et Bootstrap Icons 1.13.2 via CDN (aucune bibliothèque téléchargée) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+
+  <!-- Feuille de style personnelle -->
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ===== Barre de navigation (adaptée de l'exemple Bootstrap « Navbar fixed ») ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navigation principale">
+      <div class="container">
+        <a class="brand" href="index.html">
+          <span class="brand-logo" aria-hidden="true">LM</span>
+          <span class="brand-text">lorenzo<span class="dot">.</span>mahieu<span class="brand-cursor" aria-hidden="true"></span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+          <span class="toggler-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i>Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="cv.html"><i class="bi bi-person-vcard" aria-hidden="true"></i>CV</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="portfolio.html" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-group="portfolio"><i class="bi bi-grid-1x2" aria-hidden="true"></i>Portfolio</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="portfolio.html"><i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>Vue d'ensemble</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><span class="dropdown-header">Compétences du BUT1</span></li>
+              <li><a class="dropdown-item" href="administrer.html"><i class="bi bi-hdd-network me-2" aria-hidden="true"></i>Administrer</a></li>
+              <li><a class="dropdown-item" href="connecter.html"><i class="bi bi-broadcast me-2" aria-hidden="true"></i>Connecter</a></li>
+              <li><a class="dropdown-item" href="programmer.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Programmer</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="projets.html"><i class="bi bi-kanban" aria-hidden="true"></i>Projets</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="tech-grid" aria-hidden="true"></div>
+      <div class="glow-orb glow-orb--1" aria-hidden="true"></div>
+      <div class="container">
+        <nav aria-label="Fil d'Ariane">
+          <ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Accueil</a></li><li class="breadcrumb-item active" aria-current="page">Projets</li></ol>
+        </nav>
+        <p class="eyebrow">Réalisations personnelles</p>
+        <h1>Mes projets</h1>
+        <p class="lead mb-0">Un espace dédié aux projets informatiques que je mènerai pendant et en dehors de ma formation.</p>
+      </div>
+    </section>
+
+    <section class="section pt-5" aria-labelledby="titre-projets">
+      <div class="container">
+        <h2 class="visually-hidden" id="titre-projets">Liste des projets</h2>
+        <div class="filter-bar" role="group" aria-label="Filtrer les projets par catégorie">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true"><i class="bi bi-grid" aria-hidden="true"></i>Tous</button>
+          <button class="filter-btn" type="button" data-filter="reseaux" aria-pressed="false"><i class="bi bi-diagram-3" aria-hidden="true"></i>Réseaux informatiques</button>
+          <button class="filter-btn" type="button" data-filter="cybersecurite" aria-pressed="false"><i class="bi bi-shield-lock" aria-hidden="true"></i>Cybersécurité</button>
+          <button class="filter-btn" type="button" data-filter="programmation" aria-pressed="false"><i class="bi bi-code-slash" aria-hidden="true"></i>Programmation</button>
+          <button class="filter-btn" type="button" data-filter="electronique" aria-pressed="false"><i class="bi bi-cpu" aria-hidden="true"></i>Électronique</button>
+          <button class="filter-btn" type="button" data-filter="automatisation" aria-pressed="false"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i>Automatisation</button>
+        </div>
+
+        <!-- Grille des projets : ajouter ici les cartes en suivant le modèle ci-dessous.
+        <div class="col-md-6 col-lg-4" data-category="reseaux">
+          <article class="card-tech project-card">
+            <div class="project-media"><img src="assets/images/projet-placeholder.svg" alt="Description de l'illustration" width="640" height="360" loading="lazy"></div>
+            <div class="project-body">
+              <p class="eyebrow">Réseaux informatiques</p>
+              <h3>Nom du projet</h3>
+              <p>Description courte du projet.</p>
+              <ul class="tag-list mt-3"><li>Technologie 1</li><li>Technologie 2</li></ul>
+              <div class="project-footer">
+                <span class="status-badge is-progress">En cours</span>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/lrzmhu/NOM-DU-DEPOT"><i class="bi bi-github me-1" aria-hidden="true"></i>Code source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        Catégories possibles (data-category) : reseaux, cybersecurite, programmation, electronique, automatisation.
+        Statuts possibles : is-idea (En réflexion), is-progress (En cours), is-done (Terminé).
+        -->
+        <div class="row g-4" id="projects-grid"></div>
+
+        <!-- Message affiché tant qu'aucun projet n'est renseigné -->
+        <div class="empty-state reveal" id="projects-empty">
+          <div class="empty-icon"><i class="bi bi-rocket-takeoff" aria-hidden="true"></i></div>
+          <h2>Mes projets arrivent bientôt</h2>
+          <p data-empty-text>Cette page accueillera les projets que je réaliserai au fil de ma formation en BUT R&amp;T. En attendant, découvrez les traces de mes SAÉ dans mon portfolio.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+            <a class="btn btn-accent" href="portfolio.html">Voir mon portfolio <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" href="https://github.com/lrzmhu"><i class="bi bi-github me-2" aria-hidden="true"></i>Suivre mon GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="titre-domaines">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Domaines à explorer</p>
+          <h2 class="section-title" id="titre-domaines">Les thèmes de mes futurs projets</h2>
+          <p class="section-lead">Les domaines dans lesquels je souhaite mener des projets personnels pour mettre en pratique ce que j'apprends.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg"><article class="card-tech domain-card comp-admin reveal"><span class="icon-box"><i class="bi bi-diagram-3" aria-hidden="true"></i></span><h3>Réseaux informatiques</h3><p>Maquettes de réseaux, adressage et services.</p></article></div>
+          <div class="col-sm-6 col-lg"><article class="card-tech domain-card comp-connect reveal delay-06"><span class="icon-box"><i class="bi bi-shield-lock" aria-hidden="true"></i></span><h3>Cybersécurité</h3><p>Sécurisation de postes et de services.</p></article></div>
+          <div class="col-sm-6 col-lg"><article class="card-tech domain-card comp-prog reveal delay-12"><span class="icon-box"><i class="bi bi-code-slash" aria-hidden="true"></i></span><h3>Programmation</h3><p>Scripts, outils et petites applications.</p></article></div>
+          <div class="col-sm-6 col-lg"><article class="card-tech domain-card comp-admin reveal delay-18"><span class="icon-box"><i class="bi bi-cpu" aria-hidden="true"></i></span><h3>Électronique</h3><p>Montages et systèmes embarqués.</p></article></div>
+          <div class="col-sm-6 col-lg"><article class="card-tech domain-card comp-connect reveal delay-24"><span class="icon-box"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i></span><h3>Automatisation</h3><p>Automatiser des tâches répétitives.</p></article></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pied de page commun (adapté de l'exemple Bootstrap « Footers ») ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5">
+          <a class="brand mb-3" href="index.html">
+            <span class="brand-logo" aria-hidden="true">LM</span>
+            <span class="brand-text">lorenzo<span class="dot">.</span>mahieu</span>
+          </a>
+          <p class="mt-3">Lorenzo Mahieu, étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Béthune, Université d'Artois.</p>
+          <div class="social-links">
+            <a href="https://github.com/lrzmhu" aria-label="Mon profil GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <!-- LinkedIn : à ajouter uniquement avec un vrai profil
+            <a href="https://www.linkedin.com/in/VOTRE-PROFIL/" aria-label="Mon profil LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            -->
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2>Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="projets.html">Projets</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Informations</h2>
+          <ul class="footer-links">
+            <li><a href="mentions-legales.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Mentions légales</a></li>
+            <li><a href="mentions-legales.html#credits"><i class="bi bi-award" aria-hidden="true"></i>Crédits</a></li>
+            <li><a href="https://github.com/lrzmhu"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+            <li><a href="https://www.univ-artois.fr/"><i class="bi bi-building" aria-hidden="true"></i>Université d'Artois</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> Lorenzo Mahieu · BUT R&amp;T · IUT de Béthune</p>
+        <p class="mb-0"><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#credits">Crédits</a> : Bootstrap 5, Bootstrap Icons, Google Fonts</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Revenir en haut de la page"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Bootstrap (menu hamburger, menu déroulant) puis script personnel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

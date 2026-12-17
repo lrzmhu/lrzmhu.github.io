@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="t">
+  <title id="t">Illustration générique de projet</title>
+  <rect width="640" height="360" fill="#0f141d"/>
+  <g stroke="#ffffff" stroke-opacity=".05">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <g stroke="#2f8cff" stroke-opacity=".45" stroke-width="2" fill="none">
+    <path d="M160 180L320 100L480 180L320 260Z"/><path d="M320 100V260M160 180H480"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="160" cy="180" r="7"/><circle cx="320" cy="100" r="7"/>
+    <circle cx="480" cy="180" r="7"/><circle cx="320" cy="260" r="7"/>
+  </g>
+  <circle cx="320" cy="180" r="12" fill="#2f8cff"/>
+</svg>

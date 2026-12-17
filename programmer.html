@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programmer · Traces · Lorenzo Mahieu</title>
+  <meta name="description" content="Traces issues des SAÉ pour la compétence Programmer du BUT Réseaux et Télécommunications.">
+  <meta name="author" content="Lorenzo Mahieu">
+  <meta name="theme-color" content="#05070c">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Polices : Space Grotesk (titres), Inter (texte), JetBrains Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Bootstrap 5.3.9 et Bootstrap Icons 1.13.2 via CDN (aucune bibliothèque téléchargée) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+
+  <!-- Feuille de style personnelle -->
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page-group="portfolio">
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ===== Barre de navigation (adaptée de l'exemple Bootstrap « Navbar fixed ») ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navigation principale">
+      <div class="container">
+        <a class="brand" href="index.html">
+          <span class="brand-logo" aria-hidden="true">LM</span>
+          <span class="brand-text">lorenzo<span class="dot">.</span>mahieu<span class="brand-cursor" aria-hidden="true"></span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+          <span class="toggler-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i>Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="cv.html"><i class="bi bi-person-vcard" aria-hidden="true"></i>CV</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="portfolio.html" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-group="portfolio"><i class="bi bi-grid-1x2" aria-hidden="true"></i>Portfolio</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="portfolio.html"><i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>Vue d'ensemble</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><span class="dropdown-header">Compétences du BUT1</span></li>
+              <li><a class="dropdown-item" href="administrer.html"><i class="bi bi-hdd-network me-2" aria-hidden="true"></i>Administrer</a></li>
+              <li><a class="dropdown-item" href="connecter.html"><i class="bi bi-broadcast me-2" aria-hidden="true"></i>Connecter</a></li>
+              <li><a class="dropdown-item active" aria-current="page" href="programmer.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Programmer</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="projets.html"><i class="bi bi-kanban" aria-hidden="true"></i>Projets</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero comp-prog">
+      <div class="tech-grid" aria-hidden="true"></div>
+      <div class="glow-orb glow-orb--1" aria-hidden="true"></div>
+      <div class="container">
+        <nav aria-label="Fil d'Ariane">
+          <ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Accueil</a></li><li class="breadcrumb-item"><a href="portfolio.html">Portfolio</a></li><li class="breadcrumb-item active" aria-current="page">Programmer</li></ol>
+        </nav>
+        <p class="eyebrow">Créer des outils et des applications informatiques pour les R&amp;T</p>
+        <h1>Programmer</h1>
+        <p class="lead mb-0">Traces issues des SAÉ montrant ma capacité à lire, écrire et corriger des programmes, et à développer des outils et des sites web.</p>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <span class="badge-soft">Compétence 3</span>
+          <span class="badge-soft">Niveau 1 · S'intégrer dans un service informatique</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container trace-layout comp-prog">
+      <div class="row g-4 g-xl-5">
+        <div class="col-lg-4">
+          <div class="trace-aside">
+            <div class="aside-card">
+              <h2>Sur cette page</h2>
+              <ul class="toc">
+                <li><a href="#trace-1">Trace n°1 : site web personnel</a></li>
+                <li><a href="#trace-2">Trace n°2</a></li>
+              </ul>
+            </div>
+            <div class="aside-card">
+              <h2>Apprentissages critiques</h2>
+              <ul class="ac-list">
+                <li><span class="ac-code">AC13.01</span><span>Utiliser un système informatique et ses outils</span></li>
+                <li><span class="ac-code">AC13.02</span><span>Lire, exécuter, corriger et modifier un programme</span></li>
+                <li><span class="ac-code">AC13.03</span><span>Traduire un algorithme, dans un langage et pour un environnement donné</span></li>
+                <li><span class="ac-code">AC13.04</span><span>Connaître l'architecture et les technologies d'un site Web</span></li>
+                <li><span class="ac-code">AC13.05</span><span>Choisir les mécanismes de gestion de données adaptés au développement de l'outil et argumenter ses choix</span></li>
+                <li><span class="ac-code">AC13.06</span><span>S'intégrer dans un environnement propice au développement et au travail collaboratif</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <p class="source-note mb-4"><i class="bi bi-info-circle me-1" aria-hidden="true"></i> Chaque trace provient d'une SAÉ et suit la même structure : contexte, objectif, trace, explications techniques, apprentissages critiques associés et bilan personnel.</p>
+
+          <article class="trace" id="trace-1" aria-labelledby="trace-1-titre">
+            <header class="trace-head">
+              <span class="badge-soft"><i class="bi bi-globe2" aria-hidden="true"></i>SAÉ 1.04 · SAE14</span>
+              <h2 id="trace-1-titre">Trace n°1 · Mon site web personnel responsive</h2>
+              <p>Conception et publication de ce portfolio, réalisé individuellement dans le cadre de la SAÉ 1.04 « Se présenter sur Internet ».</p>
+            </header>
+            <div class="trace-body">
+              <section class="trace-step">
+                <span class="step-num">01</span>
+                <div>
+                  <h3>Contexte de la SAÉ</h3>
+                  <p>SAÉ 1.04 « Se présenter sur Internet » (SAE14 à l'IUT de Béthune), au premier semestre du BUT R&amp;T. Travail individuel : réaliser un site web personnel à partir d'un template Bootstrap, puis l'héberger sur GitHub Pages.</p>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">02</span>
+                <div>
+                  <h3>Objectif du travail</h3>
+                  <p>Concevoir un site responsive (petits, moyens et grands écrans) respectant les recommandations du W3C. Il comprend une présentation, un CV en HTML/CSS, un portfolio de compétences, une page de projets et des mentions légales, avec uniquement des chemins relatifs.</p>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">03</span>
+                <div>
+                  <h3>La trace présentée</h3>
+                  <p>Extrait n°1 : la barre de navigation commune à toutes les pages, qui se replie en menu « hamburger » sur petit écran.</p>
+                  <div class="code-block mb-4">
+                    <div class="code-block-head"><span>HTML · extrait de la barre de navigation</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code>&lt;!-- Menu responsive : replié en « hamburger » sous 992 px --&gt;
+&lt;nav class="navbar navbar-expand-lg fixed-top site-nav"&gt;
+  &lt;button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#menu-principal"
+          aria-controls="menu-principal" aria-expanded="false"&gt;
+    ...
+  &lt;/button&gt;
+  &lt;div class="collapse navbar-collapse" id="menu-principal"&gt;
+    &lt;ul class="navbar-nav ms-auto"&gt;
+      &lt;li class="nav-item"&gt;&lt;a class="nav-link" href="index.html"&gt;Accueil&lt;/a&gt;&lt;/li&gt;
+      &lt;li class="nav-item"&gt;&lt;a class="nav-link" href="cv.html"&gt;CV&lt;/a&gt;&lt;/li&gt;
+      ...
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+                  </div>
+                  <p>Extrait n°2 : une des requêtes média de la feuille <code>css/style.css</code>, qui adapte la mise en page aux smartphones.</p>
+                  <div class="code-block mb-4">
+                    <div class="code-block-head"><span>CSS · css/style.css</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code>/* Smartphone (&lt; 576 px) : contenus empilés, boutons pleine largeur */
+@media (max-width: 575.98px) {
+  .section { padding: 3.5rem 0; }
+  .hero-actions .btn { width: 100%; }
+  .cv-entry { grid-template-columns: 1fr; }
+  .trace-step { grid-template-columns: 1fr; }
+}</code></pre>
+                  </div>
+                  <p>Extrait n°3 : les commandes Git utilisées pour publier le site sur GitHub Pages.</p>
+                  <div class="code-block mb-4">
+                    <div class="code-block-head"><span>Terminal · Git</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code># Publication du site sur GitHub Pages
+git clone https://github.com/lrzmhu/lrzmhu.github.io.git
+cd lrzmhu.github.io
+git add -A
+git commit -m "Message décrivant la mise à jour"
+git push</code></pre>
+                  </div>
+                  <figure class="trace-figure">
+                  <div class="placeholder-media">
+                    <i class="bi bi-phone" aria-hidden="true"></i>
+                    <strong>Emplacement pour une capture commentée</strong>
+                    <small>Captures du site sur smartphone, tablette et ordinateur, montrant l'adaptation de la mise en page.</small>
+                  </div>
+                    <figcaption><span class="todo">[À compléter : ajouter la capture dans assets/images/ et la commenter]</span></figcaption>
+                  </figure>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">04</span>
+                <div>
+                  <h3>Explications techniques</h3>
+                  <ul>
+                    <li><strong>Bootstrap 5 via CDN :</strong> le framework est chargé depuis jsDelivr avec un attribut <code>integrity</code>, sans aucun fichier téléchargé dans le dépôt.</li>
+                    <li><strong>Grille responsive :</strong> les classes <code>col-md-6</code> et <code>col-lg-4</code> font passer les cartes d'une à trois colonnes selon la largeur de l'écran.</li>
+                    <li><strong>Menu :</strong> la classe <code>navbar-expand-lg</code> affiche le menu complet à partir de 992 px ; en dessous, le composant <code>collapse</code> le remplace par un bouton.</li>
+                    <li><strong>CSS personnalisé :</strong> une feuille commune utilise des variables CSS (couleurs, polices) et des requêtes média pour les trois formats d'affichage.</li>
+                    <li><strong>Accessibilité et W3C :</strong> balises sémantiques (<code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code>), textes alternatifs, lien d'évitement et contrastes élevés.</li>
+                    <li><strong>Hébergement :</strong> le dépôt <code>lrzmhu.github.io</code> est publié automatiquement par GitHub Pages ; tous les liens internes sont des chemins relatifs.</li>
+                  </ul>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">05</span>
+                <div>
+                  <h3>Apprentissages critiques associés</h3>
+                  <ul class="ac-list">
+                    <li><span class="ac-code">AC13.04</span><span>Connaître l'architecture et les technologies d'un site Web <span class="todo">[à confirmer avec le document « AC par SAÉ » de l'IUT]</span></span></li>
+                  </ul>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">06</span>
+                <div>
+                  <h3>Ce que j'ai appris</h3>
+                  <div class="learned"><p><span class="todo">[À rédiger avec mes propres mots : ce que j'ai appris sur HTML, CSS, Bootstrap et Git, les difficultés rencontrées et la façon dont je les ai résolues]</span></p></div>
+                </div>
+              </section>
+            </div>
+          </article>
+          <article class="trace" id="trace-2" aria-labelledby="trace-2-titre">
+            <header class="trace-head">
+              <span class="badge-soft"><i class="bi bi-pencil-square" aria-hidden="true"></i>Trace à compléter</span>
+              <h2 id="trace-2-titre">Trace n°2 · <span class="todo">[SAÉ x.xx : intitulé de la SAÉ]</span></h2>
+              <p>Emplacement prévu pour une trace issue d'une SAÉ et liée à la compétence Programmer.</p>
+            </header>
+            <div class="trace-body">
+              <section class="trace-step">
+                <span class="step-num">01</span>
+                <div>
+                  <h3>Contexte de la SAÉ</h3>
+                  <p><span class="todo">[À compléter : numéro et intitulé de la SAÉ, semestre, travail individuel ou en équipe, durée]</span></p>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">02</span>
+                <div>
+                  <h3>Objectif du travail</h3>
+                  <p><span class="todo">[À compléter : ce qui était demandé, résumé du cahier des charges en une ou deux phrases]</span></p>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">03</span>
+                <div>
+                  <h3>La trace présentée</h3>
+                  <figure class="trace-figure mb-4">
+                  <div class="placeholder-media">
+                    <i class="bi bi-file-earmark-code" aria-hidden="true"></i>
+                    <strong>Emplacement pour une capture commentée</strong>
+                    <small>Par exemple : exécution d'un programme ou d'un script, avec le résultat obtenu.</small>
+                  </div>
+                    <figcaption><span class="todo">[Légende : que montre cette capture, et pourquoi est-elle importante ?]</span></figcaption>
+                  </figure>
+                  <div class="code-block">
+                    <div class="code-block-head"><span>Extrait de code · à compléter</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code># Emplacement réservé à un extrait de programme issu d'une SAÉ
+# (script Python, traitement de données...)</code></pre>
+                  </div>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">04</span>
+                <div>
+                  <h3>Explications techniques</h3>
+                  <p><span class="todo">[À compléter : expliquer chaque élément important de la trace (commandes, paramètres, choix techniques) et le résultat obtenu]</span></p>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">05</span>
+                <div>
+                  <h3>Apprentissages critiques associés</h3>
+                  <ul class="ac-list">
+                    <li><span class="ac-code">AC1x.xx</span><span><span class="todo">[À compléter : code et intitulé de l'AC, d'après le document « AC par SAÉ » de l'IUT]</span></span></li>
+                  </ul>
+                </div>
+              </section>
+              <section class="trace-step">
+                <span class="step-num">06</span>
+                <div>
+                  <h3>Ce que j'ai appris</h3>
+                  <div class="learned"><p><span class="todo">[À rédiger avec mes propres mots : difficultés rencontrées, solutions trouvées, ce que je referais autrement]</span></p></div>
+                </div>
+              </section>
+            </div>
+          </article>
+
+          <nav class="comp-pager" aria-label="Autres compétences">
+            <a class="comp-connect" href="connecter.html"><small>Compétence précédente</small><strong><i class="bi bi-arrow-left me-2" aria-hidden="true"></i>Connecter</strong></a>
+            <a class="next comp-admin" href="administrer.html"><small>Compétence suivante</small><strong>Administrer<i class="bi bi-arrow-right ms-2" aria-hidden="true"></i></strong></a>
+          </nav>
+          <p class="text-center mt-4 mb-0"><a class="btn btn-ghost" href="portfolio.html"><i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>Retour au portfolio</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Pied de page commun (adapté de l'exemple Bootstrap « Footers ») ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5">
+          <a class="brand mb-3" href="index.html">
+            <span class="brand-logo" aria-hidden="true">LM</span>
+            <span class="brand-text">lorenzo<span class="dot">.</span>mahieu</span>
+          </a>
+          <p class="mt-3">Lorenzo Mahieu, étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Béthune, Université d'Artois.</p>
+          <div class="social-links">
+            <a href="https://github.com/lrzmhu" aria-label="Mon profil GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <!-- LinkedIn : à ajouter uniquement avec un vrai profil
+            <a href="https://www.linkedin.com/in/VOTRE-PROFIL/" aria-label="Mon profil LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            -->
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2>Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="projets.html">Projets</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Informations</h2>
+          <ul class="footer-links">
+            <li><a href="mentions-legales.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Mentions légales</a></li>
+            <li><a href="mentions-legales.html#credits"><i class="bi bi-award" aria-hidden="true"></i>Crédits</a></li>
+            <li><a href="https://github.com/lrzmhu"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+            <li><a href="https://www.univ-artois.fr/"><i class="bi bi-building" aria-hidden="true"></i>Université d'Artois</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> Lorenzo Mahieu · BUT R&amp;T · IUT de Béthune</p>
+        <p class="mb-0"><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#credits">Crédits</a> : Bootstrap 5, Bootstrap Icons, Google Fonts</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Revenir en haut de la page"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Bootstrap (menu hamburger, menu déroulant) puis script personnel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

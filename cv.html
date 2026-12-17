@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · Lorenzo Mahieu</title>
+  <meta name="description" content="Curriculum vitæ de Lorenzo Mahieu, étudiant en BUT Réseaux et Télécommunications.">
+  <meta name="author" content="Lorenzo Mahieu">
+  <meta name="theme-color" content="#05070c">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Polices : Space Grotesk (titres), Inter (texte), JetBrains Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Bootstrap 5.3.9 et Bootstrap Icons 1.13.2 via CDN (aucune bibliothèque téléchargée) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" integrity="sha384-nWN3KqaaVcbEsCjLSV+2jMjh62Iny/+mN3srM8TZeM8N6aj7eDl5wwYggjAJ4/sJ" crossorigin="anonymous">
+
+  <!-- Feuille de style personnelle -->
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu principal</a>
+
+  <!-- ===== Barre de navigation (adaptée de l'exemple Bootstrap « Navbar fixed ») ===== -->
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navigation principale">
+      <div class="container">
+        <a class="brand" href="index.html">
+          <span class="brand-logo" aria-hidden="true">LM</span>
+          <span class="brand-text">lorenzo<span class="dot">.</span>mahieu<span class="brand-cursor" aria-hidden="true"></span></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+          <span class="toggler-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door" aria-hidden="true"></i>Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="cv.html"><i class="bi bi-person-vcard" aria-hidden="true"></i>CV</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="portfolio.html" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-group="portfolio"><i class="bi bi-grid-1x2" aria-hidden="true"></i>Portfolio</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end">
+              <li><a class="dropdown-item" href="portfolio.html"><i class="bi bi-grid-1x2 me-2" aria-hidden="true"></i>Vue d'ensemble</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><span class="dropdown-header">Compétences du BUT1</span></li>
+              <li><a class="dropdown-item" href="administrer.html"><i class="bi bi-hdd-network me-2" aria-hidden="true"></i>Administrer</a></li>
+              <li><a class="dropdown-item" href="connecter.html"><i class="bi bi-broadcast me-2" aria-hidden="true"></i>Connecter</a></li>
+              <li><a class="dropdown-item" href="programmer.html"><i class="bi bi-code-slash me-2" aria-hidden="true"></i>Programmer</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="projets.html"><i class="bi bi-kanban" aria-hidden="true"></i>Projets</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="tech-grid" aria-hidden="true"></div>
+      <div class="glow-orb glow-orb--1" aria-hidden="true"></div>
+      <div class="container">
+        <nav aria-label="Fil d'Ariane">
+          <ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Accueil</a></li><li class="breadcrumb-item active" aria-current="page">CV</li></ol>
+        </nav>
+        <p class="eyebrow">Curriculum vitæ</p>
+        <h1>Mon CV</h1>
+        <p class="lead mb-0">Mon parcours, mes compétences et mes qualités, présentés directement en HTML et CSS.</p>
+      </div>
+    </section>
+
+    <div class="section pt-5">
+      <div class="container">
+        <div class="cv-toolbar">
+          <p class="mb-0 text-muted-2 mono small"><i class="bi bi-clock-history me-2" aria-hidden="true"></i>Dernière mise à jour : décembre 2026</p>
+          <button class="btn btn-accent" type="button" data-print><i class="bi bi-printer me-2" aria-hidden="true"></i>Imprimer ou enregistrer en PDF</button>
+        </div>
+
+        <article class="cv-sheet reveal" aria-label="Curriculum vitæ de Lorenzo Mahieu">
+          <div class="row g-0">
+
+            <!-- Colonne latérale -->
+            <aside class="col-lg-4">
+              <div class="cv-aside">
+                <div class="cv-avatar"><img src="assets/images/avatar.svg" alt="Monogramme LM de Lorenzo Mahieu" width="200" height="200"></div>
+                <h2 class="cv-name">Lorenzo Mahieu</h2>
+                <p class="cv-role">Étudiant en BUT R&amp;T · 1re année</p>
+
+                <!-- 1. Informations personnelles -->
+                <section class="cv-block mt-4" aria-labelledby="cv-infos">
+                  <h3 class="cv-block-title" id="cv-infos"><i class="bi bi-person" aria-hidden="true"></i>Informations personnelles</h3>
+                  <ul class="info-list">
+                    <li><i class="bi bi-person-badge" aria-hidden="true"></i><div><span class="label">Nom</span>Lorenzo Mahieu</div></li>
+                    <li><i class="bi bi-mortarboard" aria-hidden="true"></i><div><span class="label">Formation</span>BUT Réseaux et Télécommunications, 1re année</div></li>
+                    <li><i class="bi bi-building" aria-hidden="true"></i><div><span class="label">Établissement</span>IUT de Béthune, Université d'Artois</div></li>
+                    <li><i class="bi bi-envelope" aria-hidden="true"></i><div><span class="label">E-mail</span><span class="todo">[À compléter : adresse e-mail professionnelle]</span></div></li>
+                    <li><i class="bi bi-github" aria-hidden="true"></i><div><span class="label">GitHub</span><a href="https://github.com/lrzmhu">github.com/lrzmhu</a></div></li>
+                  </ul>
+                </section>
+
+                <!-- 6. Qualités personnelles -->
+                <section class="cv-block" aria-labelledby="cv-qualites">
+                  <h3 class="cv-block-title" id="cv-qualites"><i class="bi bi-stars" aria-hidden="true"></i>Qualités personnelles</h3>
+                  <ul class="tag-list">
+                    <li><i class="bi bi-bullseye" aria-hidden="true"></i>Rigueur</li>
+                    <li><i class="bi bi-compass" aria-hidden="true"></i>Autonomie</li>
+                    <li><i class="bi bi-arrow-repeat" aria-hidden="true"></i>Persévérance</li>
+                    <li><i class="bi bi-lightbulb" aria-hidden="true"></i>Curiosité</li>
+                  </ul>
+                </section>
+
+                <!-- 7. Centres d'intérêt -->
+                <section class="cv-block" aria-labelledby="cv-interets">
+                  <h3 class="cv-block-title" id="cv-interets"><i class="bi bi-heart" aria-hidden="true"></i>Centres d'intérêt</h3>
+                  <ul class="tag-list">
+                    <li>Informatique</li>
+                    <li>Nouvelles technologies</li>
+                    <li>Réseaux</li>
+                    <li>Cybersécurité</li>
+                  </ul>
+                  <p class="mt-3 mb-0 small"><span class="todo">[À compléter : loisirs personnels, sport, activités…]</span></p>
+                </section>
+              </div>
+            </aside>
+
+            <!-- Colonne principale -->
+            <div class="col-lg-8">
+              <div class="cv-main">
+
+                <!-- 2. Présentation -->
+                <section class="cv-block" aria-labelledby="cv-presentation">
+                  <h3 class="cv-block-title" id="cv-presentation"><i class="bi bi-chat-quote" aria-hidden="true"></i>Présentation</h3>
+                  <p class="mb-0">Étudiant en première année de BUT Réseaux et Télécommunications, je m'intéresse à l'informatique, aux réseaux et à la cybersécurité. Curieux et persévérant, je souhaite développer des compétences techniques solides dans l'administration des réseaux, les télécommunications et la programmation.</p>
+                </section>
+
+                <!-- 3. Formation -->
+                <section class="cv-block" aria-labelledby="cv-formation">
+                  <h3 class="cv-block-title" id="cv-formation"><i class="bi bi-mortarboard" aria-hidden="true"></i>Formation</h3>
+                  <div class="cv-entry">
+                    <div class="cv-entry-date">2026-2029<br>en cours</div>
+                    <div>
+                      <h4>BUT Réseaux et Télécommunications</h4>
+                      <p class="place">IUT de Béthune, Université d'Artois · actuellement en 1re année</p>
+                      <p>Formation en trois ans autour de trois compétences : administrer les réseaux et l'Internet, connecter les entreprises et les usagers, créer des outils et des applications informatiques pour les R&amp;T.</p>
+                    </div>
+                  </div>
+                  <div class="cv-entry">
+                    <div class="cv-entry-date"><span class="todo">[année]</span></div>
+                    <div>
+                      <h4>Baccalauréat <span class="todo">[à compléter : intitulé]</span></h4>
+                      <p class="place"><span class="todo">[à compléter : lycée, ville]</span></p>
+                      <p><span class="todo">[à compléter : spécialités, mention éventuelle]</span></p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 4. Compétences informatiques -->
+                <section class="cv-block" aria-labelledby="cv-info">
+                  <h3 class="cv-block-title" id="cv-info"><i class="bi bi-laptop" aria-hidden="true"></i>Compétences informatiques</h3>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="skill-group comp-admin">
+                        <h4><i class="bi bi-terminal" aria-hidden="true"></i>Systèmes d'exploitation</h4>
+                        <ul><li>Linux : ligne de commande, arborescence, droits</li><li>Windows : utilisation et configuration d'un poste</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-prog">
+                        <h4><i class="bi bi-code-slash" aria-hidden="true"></i>Programmation</h4>
+                        <ul><li>Python : bases de la programmation</li><li>Algorithmique : variables, conditions, boucles, fonctions</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-connect">
+                        <h4><i class="bi bi-globe2" aria-hidden="true"></i>Technologies Web</h4>
+                        <ul><li>HTML5 et CSS3</li><li>Framework Bootstrap 5</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-admin">
+                        <h4><i class="bi bi-git" aria-hidden="true"></i>Outils</h4>
+                        <ul><li>Git et GitHub (gestion de versions)</li><li>Suite bureautique</li></ul>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- 5. Compétences techniques -->
+                <section class="cv-block" aria-labelledby="cv-tech">
+                  <h3 class="cv-block-title" id="cv-tech"><i class="bi bi-cpu" aria-hidden="true"></i>Compétences techniques</h3>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="skill-group comp-admin">
+                        <h4><i class="bi bi-diagram-3" aria-hidden="true"></i>Réseaux</h4>
+                        <ul><li>Modèles OSI et TCP/IP</li><li>Adressage IPv4</li><li>Réseaux locaux et équipements actifs</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-connect">
+                        <h4><i class="bi bi-broadcast" aria-hidden="true"></i>Télécommunications</h4>
+                        <ul><li>Supports de transmission</li><li>Mesure et analyse de signaux</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-prog">
+                        <h4><i class="bi bi-lightning-charge" aria-hidden="true"></i>Électronique</h4>
+                        <ul><li>Lois fondamentales de l'électricité</li><li>Fondamentaux des systèmes électroniques</li></ul>
+                      </div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="skill-group comp-connect">
+                        <h4><i class="bi bi-shield-lock" aria-hidden="true"></i>Cybersécurité</h4>
+                        <ul><li>Hygiène informatique</li><li>Bonnes pratiques de sécurité</li></ul>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="cv-note">Notions étudiées en première année de BUT R&amp;T, en cours d'acquisition.</p>
+                </section>
+
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== Pied de page commun (adapté de l'exemple Bootstrap « Footers ») ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-5">
+          <a class="brand mb-3" href="index.html">
+            <span class="brand-logo" aria-hidden="true">LM</span>
+            <span class="brand-text">lorenzo<span class="dot">.</span>mahieu</span>
+          </a>
+          <p class="mt-3">Lorenzo Mahieu, étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Béthune, Université d'Artois.</p>
+          <div class="social-links">
+            <a href="https://github.com/lrzmhu" aria-label="Mon profil GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+            <!-- LinkedIn : à ajouter uniquement avec un vrai profil
+            <a href="https://www.linkedin.com/in/VOTRE-PROFIL/" aria-label="Mon profil LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            -->
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2>Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="cv.html">CV</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="projets.html">Projets</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h2>Informations</h2>
+          <ul class="footer-links">
+            <li><a href="mentions-legales.html"><i class="bi bi-file-earmark-text" aria-hidden="true"></i>Mentions légales</a></li>
+            <li><a href="mentions-legales.html#credits"><i class="bi bi-award" aria-hidden="true"></i>Crédits</a></li>
+            <li><a href="https://github.com/lrzmhu"><i class="bi bi-github" aria-hidden="true"></i>GitHub</a></li>
+            <li><a href="https://www.univ-artois.fr/"><i class="bi bi-building" aria-hidden="true"></i>Université d'Artois</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span data-year>2026</span> Lorenzo Mahieu · BUT R&amp;T · IUT de Béthune</p>
+        <p class="mb-0"><a href="mentions-legales.html">Mentions légales</a> · <a href="mentions-legales.html#credits">Crédits</a> : Bootstrap 5, Bootstrap Icons, Google Fonts</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Revenir en haut de la page"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Bootstrap (menu hamburger, menu déroulant) puis script personnel -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
