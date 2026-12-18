@@ -267,10 +267,35 @@ git push</code></pre>
                       </table>
                     </div>
                   </div>
+                  <p>Extrait de mon script <code>scripts/collecte.py</code> :</p>
                   <div class="code-block mb-0">
-                    <div class="code-block-head"><span>Python · scripts/collecte.py · à compléter</span><button class="btn-copy" type="button">Copier</button></div>
-                    <pre><code># Emplacement réservé à un extrait commenté de scripts/collecte.py
-# (téléchargement des données SNCF et enregistrement dans data/raw/).</code></pre>
+                    <div class="code-block-head"><span>Python · scripts/collecte.py (extrait)</span><button class="btn-copy" type="button">Copier</button></div>
+                    <pre><code># Export CSV complet du jeu de données (API Opendatasoft de data.sncf.com),
+# avec le point-virgule comme séparateur.
+URL_CSV = (
+    "https://data.sncf.com/api/explore/v2.1/catalog/datasets/"
+    "regularite-mensuelle-ter/exports/csv?delimiter=%3B"
+)
+
+
+def telecharger(url: str = URL_CSV) -&gt; bytes:
+    """Récupère le contenu brut du CSV depuis l'API."""
+    requete = urllib.request.Request(url, headers={"User-Agent": "SAE105-regularite-ter"})
+    with urllib.request.urlopen(requete, timeout=60) as reponse:
+        return reponse.read()
+
+
+def verifier_entete(contenu: bytes) -&gt; None:
+    """Vérifie que la première ligne contient bien les colonnes attendues."""
+    premiere_ligne = contenu.decode("utf-8-sig").splitlines()[0]
+    colonnes = premiere_ligne.split(";")
+    manquantes = [c for c in COLONNES_ATTENDUES if c not in colonnes]
+    if manquantes:
+        raise ValueError(f"Format inattendu, colonnes manquantes : {manquantes}")
+
+# [...] Dans main() : comptage des lignes avec le module csv, car certains
+# commentaires contiennent des retours à la ligne.
+nb_lignes = sum(1 for _ in csv.reader(io.StringIO(texte), delimiter=";")) - 1  # sans l'en-tête</code></pre>
                   </div>
                 </div>
               </section>
@@ -279,7 +304,9 @@ git push</code></pre>
                 <div>
                   <h3>Explications techniques</h3>
                   <ul>
-                    <li><strong>Collecte automatisée :</strong> le script <code>scripts/collecte.py</code> télécharge le jeu de données de régularité mensuelle des TER publié par la SNCF et l'enregistre dans <code>data/raw/</code>. Le fichier <code>collecte.json</code> garde une trace de chaque collecte : date, nombre de lignes et taille.</li>
+                    <li><strong>Téléchargement :</strong> la fonction <code>telecharger()</code> interroge l'API Opendatasoft de data.sncf.com, qui fournit l'export CSV complet du jeu de données « Régularité mensuelle TER ». La requête s'identifie par un en-tête <code>User-Agent</code> et abandonne au bout de 60 secondes si le serveur ne répond pas.</li>
+                    <li><strong>Contrôle du format :</strong> avant d'enregistrer quoi que ce soit, <code>verifier_entete()</code> lit la première ligne du fichier et vérifie que les sept colonnes utilisées par le traitement (date, région, trains programmés, ayant circulé, annulés, en retard, taux de régularité) sont présentes. Si la SNCF change son format, le script s'arrête avec un message clair au lieu de produire des résultats faux.</li>
+                    <li><strong>Comptage fiable :</strong> certains commentaires du fichier contiennent des retours à la ligne. Compter les lignes du texte donnerait donc un résultat faux ; le module <code>csv</code> compte, lui, de vrais enregistrements. Le nombre obtenu, la date de collecte et la taille du fichier sont enregistrés dans <code>collecte.json</code>.</li>
                     <li><strong>Données brutes :</strong> le fichier CSV compte 2 422 lignes, de janvier 2013 à novembre 2026. Il est conservé tel quel ; le nettoyage se fera dans un script séparé, à la séance suivante.</li>
                     <li><strong>Premiers résultats :</strong> l'Occitanie est la région la plus touchée (11,7 % de retards), la Bretagne la plus fiable, et novembre est le mois le plus difficile (11,1 % de retards).</li>
                     <li><strong>Travail collaboratif :</strong> le projet est versionné sous Git sur le GitLab de l'IUT. Chaque membre de l'équipe dispose de son propre compte, ce qui permet de suivre qui a contribué à quoi dans l'historique.</li>
