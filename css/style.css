@@ -1116,11 +1116,13 @@ img { max-width: 100%; height: auto; }
 .project-card:hover .project-media img { transform: scale(1.04); }
 .project-card .project-body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
 .project-card .project-footer { margin-top: auto; padding-top: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
-/* Carte projet illustrée par un document (fond blanc, image entière) */
-.project-card .project-media--doc { aspect-ratio: auto; background: #fff; padding: 1rem 1.25rem; }
-.project-card .project-media--doc img { height: auto; object-fit: contain; }
-.project-card:hover .project-media--doc img { transform: none; }
+/* Carte projet illustrée par une capture d'écran entière */
+.project-card .project-media--shot { aspect-ratio: auto; background: #0b0f17; }
+.project-card .project-media--shot img { height: auto; object-fit: contain; }
 
+/* Extrait de document dans une carte projet (fond blanc) */
+.report-figure a { display: block; padding: 0.75rem 1rem; background: #fff; border-radius: var(--radius-sm); }
+.report-figure figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--c-muted); }
 .status-badge { font-family: var(--f-mono); font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 999px; border: 1px solid currentColor; }
 .status-badge.is-progress { color: #febc2e; }
 .status-badge.is-done { color: #34d399; }
