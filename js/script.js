@@ -230,7 +230,8 @@
       var cards = grid.querySelectorAll("[data-category]");
       var visibleCount = 0;
       cards.forEach(function (card) {
-        var match = filter === "all" || card.dataset.category === filter;
+        // Une carte peut appartenir à plusieurs catégories, séparées par des espaces.
+        var match = filter === "all" || card.dataset.category.split(" ").indexOf(filter) !== -1;
         card.hidden = !match;
         if (match) visibleCount++;
       });

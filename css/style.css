@@ -1116,6 +1116,11 @@ img { max-width: 100%; height: auto; }
 .project-card:hover .project-media img { transform: scale(1.04); }
 .project-card .project-body { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
 .project-card .project-footer { margin-top: auto; padding-top: 1rem; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+/* Carte projet « vedette » : illustration à gauche sur grand écran */
+.project-card--wide .project-media { aspect-ratio: auto; height: 100%; min-height: 240px; border-bottom: 0; border-right: 1px solid var(--c-border); }
+@media (max-width: 991.98px) {
+  .project-card--wide .project-media { aspect-ratio: 16 / 9; height: auto; min-height: 0; border-right: 0; border-bottom: 1px solid var(--c-border); }
+}
 .status-badge { font-family: var(--f-mono); font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 999px; border: 1px solid currentColor; }
 .status-badge.is-progress { color: #febc2e; }
 .status-badge.is-done { color: #34d399; }

@@ -103,10 +103,42 @@
         Catégories possibles (data-category) : reseaux, cybersecurite, programmation, electronique, automatisation.
         Statuts possibles : is-idea (En réflexion), is-progress (En cours), is-done (Terminé).
         -->
-        <div class="row g-4" id="projects-grid"></div>
+        <div class="row g-4" id="projects-grid">
+          <div class="col-12" data-category="programmation cybersecurite">
+            <article class="card-tech project-card project-card--wide reveal">
+              <div class="row g-0">
+                <div class="col-lg-5">
+                  <div class="project-media"><img src="assets/images/projet-placeholder.svg" alt="Illustration générique de projet" width="640" height="360" loading="lazy"></div>
+                </div>
+                <div class="col-lg-7">
+                  <div class="project-body">
+                    <p class="eyebrow">Programmation · Cybersécurité</p>
+                    <h3>REPAIR AI</h3>
+                    <p>Logiciel de bureau de diagnostic et de dépannage informatique, destiné aux particuliers comme aux techniciens. Il analyse l'ordinateur, explique chaque problème détecté et propose des solutions, sans jamais présenter une réparation comme réussie avant de l'avoir vérifiée.</p>
+                    <ul class="check-list my-3">
+                      <li>Diagnostic matériel en temps réel : processeur, mémoire, disques (état SMART), batterie et réseau, avec un score de santé expliqué.</li>
+                      <li>Diagnostic logiciel : programmes au démarrage, services, journaux d'erreurs et protections de sécurité ; chaque problème a une gravité, une cause probable et une solution.</li>
+                      <li>Centre de réparation : aperçu, confirmation, journalisation et annulation des opérations.</li>
+                      <li>Assistant IA local et gratuit (Ollama), qui s'appuie sur le dernier diagnostic.</li>
+                      <li>Fiches clients, historique des interventions et rapports PDF.</li>
+                    </ul>
+                    <ul class="tag-list">
+                      <li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Tauri (Rust)</li><li>SQLite</li><li>Ollama</li>
+                    </ul>
+                    <p class="small text-muted-2 mt-3 mb-0">Projet personnel réalisé avec l'aide de l'assistant d'intelligence artificielle Claude : j'ai défini le cahier des charges et fait les choix techniques, puis testé et validé chaque étape sur mon ordinateur.</p>
+                    <div class="project-footer">
+                      <span class="status-badge is-done">Version 0.1 fonctionnelle</span>
+                      <span class="small text-muted-2">Windows · Linux testé</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
 
         <!-- Message affiché tant qu'aucun projet n'est renseigné -->
-        <div class="empty-state reveal" id="projects-empty">
+        <div class="empty-state reveal" id="projects-empty" hidden>
           <div class="empty-icon"><i class="bi bi-rocket-takeoff" aria-hidden="true"></i></div>
           <h2>Mes projets arrivent bientôt</h2>
           <p data-empty-text>Cette page accueillera les projets que je réaliserai au fil de ma formation en BUT R&amp;T. En attendant, découvrez les traces de mes SAÉ dans mon portfolio.</p>
